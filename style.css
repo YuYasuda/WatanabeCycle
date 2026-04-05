@@ -1,0 +1,258 @@
+/* =========================
+   ベーススタイル（モバイルファースト）
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.7;
+  color: #2c3e50;
+  background-color: #f7fbff;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+.container {
+  width: min(100%, 1000px);
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+/* =========================
+   ヘッダー
+========================= */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #d8e7f3;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  min-height: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+  padding-block: 10px;
+}
+
+.shop-name {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #1f567d;
+}
+
+.phone-link {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #0d5f91;
+  text-decoration: none;
+  background: #e1f3ff;
+  border: 1px solid #96caea;
+  border-radius: 999px;
+  padding: 8px 14px;
+}
+
+/* =========================
+   メインビジュアル
+========================= */
+.hero {
+  background: linear-gradient(145deg, #dff4ff, #edf7ff 55%, #ffffff);
+  padding-block: 56px;
+}
+
+.hero-content h2 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3.8vw, 2.2rem);
+  line-height: 1.4;
+}
+
+.hero-content p {
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+.hero-lead {
+  margin: 0 0 10px;
+  display: inline-block;
+  font-weight: 700;
+  color: #0f6da5;
+  background-color: #ffffff;
+  border: 1px solid #b7dff6;
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+
+.hero-phone {
+  display: inline-block;
+  margin-top: 24px;
+  background: #0e6ea8;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 18px;
+  border-radius: 10px;
+}
+
+/* =========================
+   共通セクション
+========================= */
+.section {
+  padding-block: 44px;
+}
+
+.section-alt {
+  background-color: #eef6fc;
+}
+
+.section-title {
+  margin: 0 0 20px;
+  font-size: clamp(1.25rem, 3.5vw, 1.75rem);
+  color: #1f567d;
+}
+
+.narrow {
+  max-width: 780px;
+}
+
+/* 営業情報カード */
+.info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.info-card {
+  background: #ffffff;
+  border: 1px solid #d5e6f2;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.info-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.info-card p {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+/* サービス一覧 */
+.service-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.service-list li {
+  background: #ffffff;
+  border: 1px solid #d3e5f2;
+  border-left: 5px solid #78b9df;
+  border-radius: 10px;
+  padding: 14px;
+  font-weight: 500;
+}
+
+/* 支払い方法 */
+.payment-text {
+  margin: 0;
+  background: #ffffff;
+  border: 1px dashed #9bc8e4;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+/* 店舗情報 */
+.store-info {
+  margin: 0;
+}
+
+.store-info div {
+  padding-block: 12px;
+  border-bottom: 1px solid #d7e5ef;
+}
+
+.store-info dt {
+  font-weight: 700;
+  color: #1d5d89;
+}
+
+.store-info dd {
+  margin: 6px 0 0;
+}
+
+.store-info a {
+  color: #0e6ea8;
+  font-weight: 700;
+}
+
+/* フッター */
+.site-footer {
+  background: #1f567d;
+  color: #ffffff;
+  padding-block: 20px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer a {
+  color: #d7f0ff;
+  font-weight: 700;
+}
+
+/* =========================
+   PC向けレイアウト（768px以上）
+========================= */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 14px;
+  }
+
+  .info-grid {
+    flex-direction: row;
+  }
+
+  .info-grid .info-card {
+    flex: 1;
+  }
+
+  .service-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
